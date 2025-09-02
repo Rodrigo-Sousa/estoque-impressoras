@@ -8,4 +8,13 @@ Desenvolvendo o frontend com React, o backend em Node.js e lincando com o banco 
 
 1. Desenvolvendo o Backend da aplicação:
    - criando o projeto, com o nome **suprimentos-impressoras**;
-      - Primeiro comando rodado no terminal (após está na pasta onde o projeto será desenvolvido): `npm init -y`
+      - Primeiro comando rodado no terminal (após está na pasta onde o projeto será desenvolvido): `npm init -y`;
+      - Dependências do Projeto:
+         - body-parser
+         - cors
+         - express
+         - mysql2
+         - sequelize
+            - Para testarmos a aplicação com o _hot reload_: **_nodemon_**
+    - Adicionado o arquivo _.gitignore_, inserindo quais arquivos não serão submetidos ao _GitHub_
+    - 
